@@ -52,3 +52,5 @@ Creating a new game in the Epic Games Store and configuring it to be useable can
     * Set `config.epic_deployment` to your `Deployment ID`
 
 :information_source: When running a game from the Epic Games Store, only the `config.epic_product`, `config.epic_client` and `config.epic_clientsecret` are used as all other values are provided as parameters by Epic and the configuration is ignored.
+
+* Finally, [[Add achievements and stats to your game]]
