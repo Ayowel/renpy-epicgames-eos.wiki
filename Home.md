@@ -4,4 +4,4 @@ Welcome to the Epic Games EOS SDK integration for Ren'Py wiki
 * [[Add achievements and stats to your game]]
 * [[Common questions and issues]]
 
-Share your projects that use this this extension and get help on [[https://discord.gg/XSBezHkR8p|discord]]
+Share your projects that use this this extension and get help on [[discord|https://discord.gg/XSBezHkR8p]]
