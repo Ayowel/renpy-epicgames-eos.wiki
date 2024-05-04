@@ -64,3 +64,15 @@ Unfortunately, Epic Games' API does not allow to clear achievements, so you will
     * Copy the PUID in the search field and press `Search`
     * Select all stats and press `Reset`
 </details>
+<details>
+<summary>What should I do to be allowed to use the extension?</summary>
+<br />
+
+The extension is free & open source, you don't have to do anything.
+
+If you want, you may:
+
+* Sponsor the developer on [ko-fi](https://ko-fi.com/Ayowel)
+* Credit the extension in your game
+
+</details>
