@@ -25,6 +25,19 @@ Follow the steps provided under `Epic SDK game development` in the README.
 
 </details>
 <details>
+<summary>The extension does not work when I create a release build</summary>
+<br />
+
+Check your Ren'Py version: In Ren'Py 8.3.0 to 8.3.2, `.rpe` extensions were temporarily removed from release builds. Update to a later or earlier Ren'Py version to avoid this problem. If you can't/don't want to, you also may add the following lines to a `.rpy` file in your game to remove the distribution ignore from your game:
+
+```py
+init python in build:
+    early_base_patterns = [*filter(lambda x: '.rpe' not in x[0], early_base_patterns)]
+```
+
+If your Ren'Py version is OK, make sure that your `build.classify` configuration did not remove some of the files used by the extension from the release build and that you have the `build.classify` calls recommended in the extension's README in your game.
+</details>
+<details>
 <summary>The login succeeds but unlocking achievements fails</summary>
 <br />
 
