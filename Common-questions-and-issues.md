@@ -41,7 +41,10 @@ If your Ren'Py version is OK, make sure that your `build.classify` configuration
 <summary>The login succeeds but unlocking achievements fails</summary>
 <br />
 
-If the connection succeeds but no achievement is unlocked and no error appears in `log.txt`, check the implementation of achievements, it should look like the section in green and not like the one in red:
+If the connection succeeds but no achievement is unlocked and no error appears in `log.txt`:
+
+1. Make sure to remove all persistent game data before testing (in case the achievement is already granted locally)
+2. Check the implementation of achievements, it should look like the section in green and not like the one in red:
 
 ```patch
 -if not achievement.has('my_achievement'):
@@ -52,7 +55,7 @@ If the connection succeeds but no achievement is unlocked and no error appears i
 If it looks like the first section, either update your code or make sure that the achievement is not already granted locally by opening the developer console (SHIFT + O) and typing `achievement.has('my_achievement')`.
 If the achievement is already granted, clear it with `achievement.clear('my_achievement')` and ensure that the value of `achievement.has('my_achievement')` is now `False`.
 
-If your code is up-to-date and/or the achievement is still considered granted event after trying to clear it, it may still be granted within Epic Games's system, in which case follow the steps provided in the section `Achievements granted once stay granted even after clearing them` to clear them.
+3. If your code is up-to-date and/or the achievement is still considered granted event after trying to clear it, it may still be granted within Epic Games's system, in which case follow the steps provided in the section `Achievements granted once stay granted even after clearing them` to clear them.
 
 </details>
 <details>
