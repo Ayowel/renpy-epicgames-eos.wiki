@@ -20,13 +20,9 @@ Creating a new game in the Epic Games Store and configuring it to be useable can
     * Enable the following achievements features:
       * `findAchievementsForLocalUser`
       * `unlockAchievementForLocalUser`
-      * `findAchievementDefinitions`
-      * `readAchievementDefinition`
     * Enable the following stats features:
       * `findStatsForLocalUser`
       * `ingestForLocalUser`
-      * `findStats`
-      * `readStats`
     * Press `Save & Exit`
   * Press `Save & Exit`
 
@@ -37,8 +33,9 @@ Creating a new game in the Epic Games Store and configuring it to be useable can
   * Press `Linked Clients` on your application
   * Select the new client and press `Save changes`
 * Ensure that permissions are configured:
-  * Go to `Epic Account Services` in the left menu
+  * Go to `Epic Online Services` -> `Epic Account Services` in the left menu
   * Press `Permissions` on your application
+  * Check the `Friends (friends_list)` option (required for client overlay integration)
   * Press `Save changes`
 * Update Ren'Py configuration:
   * Go to `Product Settings`
